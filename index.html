@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тренер по акробатическому рок-н-роллу</title>
+<style>
+html { scroll-behavior: smooth; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #1e293b; background: #ffffff; }
+
+header { background: #0f172a; color: #fff; position: sticky; top: 0; z-index: 1000; }
+.nav-box { max-width: 1140px; margin: 0 auto; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.15rem; color: #fff; text-decoration: none; }
+
+.pair-icon { width: 38px; height: 38px; }
+.couple { transform-origin: 24px 36px; animation: groove 1.4s ease-in-out infinite; }
+@keyframes groove { 0%, 100% { transform: rotate(-4deg); } 50% { transform: translateY(-2px) rotate(4deg); } }
+
+.menu { list-style: none; display: flex; flex-wrap: wrap; gap: 20px; }
+.menu a { color: #e2e8f0; text-decoration: none; font-weight: 500; }
+.menu a:hover { color: #f43f5e; }
+
+.hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fff; padding: 90px 20px; text-align: center; }
+.hero h1 { font-size: 2.5rem; margin-bottom: 16px; }
+.hero p { max-width: 750px; margin: 0 auto 28px; color: #dbeafe; font-size: 1.15rem; }
+
+.btn { display: inline-block; background: #f43f5e; color: #fff; padding: 13px 26px; border-radius: 8px; text-decoration: none; font-weight: 600; border: none; cursor: pointer; }
+.btn:hover { background: #e11d48; }
+
+.sec { max-width: 1140px; margin: 0 auto; padding: 60px 20px; background: #fff; }
+h2 { font-size: 1.9rem; margin-bottom: 28px; color: #0f172a; border-left: 5px solid #f43f5e; padding-left: 14px; }
+h3 { font-size: 1.25rem; margin-bottom: 10px; color: #0f172a; }
+
+.about-grid { display: grid; grid-template-columns: 320px 1fr; gap: 30px; background: #f8fafc; border: 1px solid #e2e8f0; padding: 28px; border-radius: 14px; }
+.about-grid img { width: 100%; border-radius: 12px; display: block; }
+.about-text p { margin-bottom: 14px; }
+.badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.badge { background: #fff1f2; color: #be123c; border: 1px solid #fecdd3; padding: 6px 14px; border-radius: 20px; font-weight: 600; font-size: 0.9rem; }
+
+.video-box { margin-top: 30px; background: #f8fafc; border: 1px solid #e2e8f0; padding: 24px; border-radius: 14px; }
+.video-box video { width: 100%; max-height: 460px; border-radius: 10px; background: #000; display: block; }
+
+.gal-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+.gal-grid img { width: 100%; height: 250px; object-fit: cover; border-radius: 12px; display: block; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; margin-top: 18px; }
+.card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; overflow: hidden; }
+.card img { width: 100%; height: 200px; object-fit: cover; display: block; }
+.card-body { padding: 20px; }
+
+.cont-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; }
+form, .cont-card { background: #f8fafc; border: 1px solid #e2e8f0; padding: 26px; border-radius: 14px; display: flex; flex-direction: column; gap: 14px; }
+input, textarea { width: 100%; padding: 11px; border: 1px solid #cbd5e1; border-radius: 8px; font-family: inherit; font-size: 1rem; background: #fff; }
+.soc-links { display: flex; gap: 12px; margin-top: 12px; }
+.soc-btn { display: inline-block; padding: 10px 18px; border-radius: 8px; background: #1e3a8a; color: #fff; text-decoration: none; font-weight: 600; }
+.soc-btn:hover { background: #f43f5e; }
+
+footer { background: #0f172a; color: #cbd5e1; text-align: center; padding: 28px 20px; margin-top: 40px; }
+@media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-box">
+    <a href="#home" class="logo">
+      <svg class="pair-icon" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="21" stroke="#f43f5e" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <g class="couple">
+          <circle cx="21" cy="24" r="3.2" fill="#fff"/>
+          <path d="M15 41 L19 30 L24 30 L28 41 M21.5 28 L21.5 31 M16 25 L21.5 28 L27 22" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="31" cy="12" r="2.8" fill="#f43f5e"/>
+          <path d="M15 15 Q23 18 29 15 L35 10 M24 17 L21 22" stroke="#f43f5e" stroke-width="2.6" stroke-linecap="round"/>
+        </g>
+      </svg>
+      <span>ROCK'N'ROLL COACH</span>
+    </a>
+    <ul class="menu">
+      <li><a href="#home">Главная</a></li>
+      <li><a href="#about">Обо мне</a></li>
+      <li><a href="#gallery">Галерея</a></li>
+      <li><a href="#trainings">Тренировки</a></li>
+      <li><a href="#travel">Соревнования</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+  </div>
+</header>
+
+<div id="home" class="hero">
+  <h1>Тренер по акробатическому рок-н-роллу</h1>
+  <p>Энергия танца, акробатика и чемпионский характер. Индивидуальные и групповые тренировки для детей и взрослых.</p>
+  <a href="#contacts" class="btn">Записаться на пробную тренировку</a>
+</div>
+
+<div id="about" class="sec">
+  <h2>Обо мне</h2>
+  <div class="about-grid">
+    <img src="main-photo.jpg" alt="Фото тренера">
+    <div class="about-text">
+      <p>Привет! Я действующий тренер по акробатическому рок-н-роллу и <strong>Кандидат в мастера спорта (КМС)</strong>. Этот яркий, динамичный и зрелищный вид спорта стал частью моей жизни более 10 лет назад.</p>
+      <p>За годы спортивной карьеры я прошла путь от первых шагов в зале до всероссийских и международных турниров. Мне довелось выступать на крупнейших площадках во многих городах России, а также представлять нашу страну на соревнованиях во Франции.</p>
+      <p>Сегодня я передаю свой опыт ученикам: помогаю развить координацию, силу, гибкость, чувство ритма и уверенность на паркете.</p>
+      <div class="badges">
+        <span class="badge">КМС по акробатическому рок-н-роллу</span>
+        <span class="badge">10+ лет в спорте</span>
+        <span class="badge">Турниры в РФ и Франции</span>
+      </div>
+    </div>
+  </div>
+  <div class="video-box">
+    <h3>Мои выступления на паркете</h3>
+    <video controls poster="gallery-1.jpg">
+      <source src="video.mp4" type="video/mp4">
+    </video>
+  </div>
+</div>
+
+<div id="gallery" class="sec">
+  <h2>Галерея выступлений</h2>
+  <div class="gal-grid">
+    <img src="gallery-1.jpg" alt="Выступление 1">
+    <img src="gallery-2.jpg" alt="Выступление 2">
+    <img src="gallery-3.jpg" alt="Выступление 3">
+    <img src="gallery-4.jpg" alt="Выступление 4">
+  </div>
+</div>
+
+<div id="trainings" class="sec">
+  <h2>Виды тренировок</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="train-1.jpg" alt="Начальная подготовка">
+      <div class="card-body">
+        <h3>Начальная подготовка (5–8 лет)</h3>
+        <p>Постановка базового хода рок-н-ролла, развитие координации, растяжки и чувства ритма. Первые шаги на паркете без стресса.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="train-2.jpg" alt="Спортивные пары">
+      <div class="card-body">
+        <h3>Спортивные пары и формейшн</h3>
+        <p>Углубленная техника, отработка синхронности, безопасная постановка акробатических элементов и подготовка к турнирам.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="train-3.jpg" alt="Индивидуальные тренировки">
+      <div class="card-body">
+        <h3>Индивидуальные тренировки</h3>
+        <p>Персональный разбор техники, работа над ошибками, повышение выносливости и подготовка к сдаче на спортивные разряды.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="travel" class="sec">
+  <h2>Выездные соревнования и сборы</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="travel-russia.jpg" alt="Россия">
+      <div class="card-body">
+        <h3>Соревнования в России</h3>
+        <p>Регулярные выезды на чемпионаты, первенства и всероссийские турниры в Москве, Санкт-Петербурге, Казани и Сочи.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="travel-world.jpg" alt="Мир">
+      <div class="card-body">
+        <h3>Соревнования по миру</h3>
+        <p>Международный соревновательный опыт, включая выступления на крупных европейских площадках и турнирах во Франции.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="travel-camp.jpg" alt="Сборы">
+      <div class="card-body">
+        <h3>Спортивные сборы</h3>
+        <p>Летние и зимние выездные интенсивы: усиленная ОФП, постановка новых программ, акробатика и сплочение команды.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="contacts" class="sec">
+  <h2>Записаться на тренировку</h2>
+  <div class="cont-grid">
+    <form id="f" novalidate>
+      <input type="text" placeholder="Ваше имя" required>
+      <input type="email" id="email" placeholder="Ваша почта (например, name@mail.ru)" required>
+      <div id="email-err" style="color: #e11d48; font-size: 0.85rem; margin-top: -8px; display: none;">Введите корректную почту с символом @</div>
+      <textarea rows="4" placeholder="Возраст ученика, уровень подготовки"></textarea>
+      <button type="submit" class="btn">Отправить заявку</button>
+      <div id="st" style="color:#15803d;font-weight:600;"></div>
+    </form>
+    <div class="cont-card">
+      <h3>Прямая связь с тренером</h3>
+      <p>Телефон: <a href="tel:+79119819450">+7 (911) 981-94-50</a></p>
+      <p>Email: <a href="mailto:coach.rnr@mail.ru">coach.rnr@mail.ru</a></p>
+      <div class="soc-links">
+        <a href="https://vk.com" target="_blank" class="soc-btn">ВКонтакте</a>
+        <a href="https://max.ru" target="_blank" class="soc-btn">Написать в MAX</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<footer>
+  <p>© 2026 Тренер по акробатическому рок-н-роллу. Все права защищены.</p>
+</footer>
+
+<script>
+  const form = document.getElementById('f');
+  const email = document.getElementById('email');
+  const err = document.getElementById('email-err');
+  const st = document.getElementById('st');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const val = email.value.trim();
+
+    if (!val.includes('@') || val.indexOf('@') === 0 || val.endsWith('@')) {
+      email.style.setProperty('border', '2px solid #e11d48', 'important');
+      email.style.setProperty('background-color', '#fff1f2', 'important');
+      err.style.display = 'block';
+      st.textContent = '';
+      return;
+    }
+
+    email.classList.remove('error');
+    err.classList.remove('show');
+    st.textContent = 'Заявка успешно отправлена! Тренер скоро свяжется с вами.';
+    form.reset();
+  });
+
+  email.addEventListener('input', function() {
+    email.classList.remove('error');
+    err.classList.remove('show');
+  });
+</script>
+
